@@ -1,0 +1,7 @@
+# Rust / Cargo
+target/
+.direnv/
+
+# Nix
+result
+
